@@ -43,13 +43,15 @@
 
 ### 🚀 Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[macxterm](https://github.com/yuj11nn/macxterm)** | Native macOS SSH client: terminal tabs, SFTP with drag & drop, server monitor, AI agents via MCP. Released, downloadable. | Swift · SwiftUI |
-| **[stp-bsuir-skill](https://github.com/yuj11nn/stp-bsuir-skill)** | AI agent skill that formats and validates BSUIR student papers to the STP 01–2024 standard and generates `.docx`. | Python · AI agents |
-| **[ledger-api](https://github.com/yuj11nn/ledger-api)** | Payments & accounts with double-entry transfers: balances match to the cent under concurrent requests. 🚧 in progress | Java 21 · Spring Boot · PostgreSQL · Kafka |
+Three services about where backends usually break: money, stock and external integrations.
 
-**Up next:** order & stock reservation that never sells the last item twice (Redis, PostgreSQL), and reliable webhook delivery with retries (Kafka, Micrometer).
+| Project | Problem it solves | Stack |
+|---|---|---|
+| **[ledger-api](https://github.com/yuj11nn/ledger-api)** | Payments & accounts with double-entry transfers: balances match to the cent under concurrent requests | Java 21 · Spring Boot · PostgreSQL · Kafka |
+| **[order-stock-service](https://github.com/yuj11nn/order-stock-service)** | Order & stock reservation that never sells the last item twice | Spring Boot · PostgreSQL · Redis |
+| **[webhook-relay](https://github.com/yuj11nn/webhook-relay)** | Webhook intake & delivery that loses nothing when the receiver is down | Spring Security · Kafka · Micrometer |
+
+🚧 All three are in active development.
 
 ---
 
